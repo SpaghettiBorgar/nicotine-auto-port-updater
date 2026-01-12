@@ -1,0 +1,5 @@
+Version="2025-01-10"
+Authors=['SpaghettiBorgar']
+Name="Auto Port Updater"
+Description="Periodically scans a file to update listening port"
+Prefix="APU"
